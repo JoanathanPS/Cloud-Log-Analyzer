@@ -188,7 +188,13 @@ npm run lint
 
 ## 📸 Screenshots
 
-> _Screenshots of the dashboard, log viewer, alerts panel, and analytics page can be added here_
+<img src="https://github.com/user-attachments/assets/eed4dec2-6b19-4a42-82a5-197570b29f9b" width="600" height="330" style="object-fit:cover;" />
+<img src="https://github.com/user-attachments/assets/83230c79-6725-452f-bd77-976ed5bc9384" width="600" height="330" style="object-fit:cover;" />
+<img src="https://github.com/user-attachments/assets/ab483a5c-be55-4a12-b6cd-30a5236de9a1" width="600" height="330" style="object-fit:cover;" />
+<img src="https://github.com/user-attachments/assets/bb56c380-2ea5-49cd-942b-e878a300519a" width="600" height="330" style="object-fit:cover;" />
+<img src="https://github.com/user-attachments/assets/a2cfeed5-064e-4ad7-8ac1-290ad4d909e4" width="600" height="330" style="object-fit:cover;" />
+
+
 
 ### Key Features Showcase
 - **Dashboard**: Real-time stat cards, live log feed, and severity trend charts
