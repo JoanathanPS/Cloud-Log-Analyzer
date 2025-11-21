@@ -5,6 +5,8 @@
 [![MongoDB](https://img.shields.io/badge/MongoDB-7.0-green.svg)](https://www.mongodb.com/)
 [![License](https://img.shields.io/badge/License-ISC-blue.svg)](LICENSE)
 
+**Repository**: [https://github.com/JoanathanPS/Cloud-Log-Analyzer](https://github.com/JoanathanPS/Cloud-Log-Analyzer)
+
 > Enterprise-grade real-time log monitoring and error analysis platform with smart alerting, anomaly detection, and cloud-ready infrastructure.
 
 ## 📋 Overview
@@ -93,7 +95,7 @@ Cloud-Log-Analyzer/
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yourusername/Cloud-Log-Analyzer.git
+   git clone https://github.com/JoanathanPS/Cloud-Log-Analyzer.git
    cd Cloud-Log-Analyzer
    ```
 
@@ -186,7 +188,13 @@ npm run lint
 
 ## 📸 Screenshots
 
-> _Add screenshots of your dashboard, log viewer, alerts panel, and analytics page here_
+> _Screenshots of the dashboard, log viewer, alerts panel, and analytics page can be added here_
+
+### Key Features Showcase
+- **Dashboard**: Real-time stat cards, live log feed, and severity trend charts
+- **Log Viewer**: Interactive filtering and real-time log ingestion
+- **Alerts Panel**: Smart deduplicated alerts with acknowledge/resolve actions
+- **Analytics**: Comprehensive charts showing error trends and service reliability
 
 ## 🤝 Contributing
 
@@ -198,8 +206,9 @@ This project is licensed under the ISC License.
 
 ## 👤 Author
 
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
+**JoanathanPS**
+- GitHub: [@JoanathanPS](https://github.com/JoanathanPS)
+- Repository: [Cloud-Log-Analyzer](https://github.com/JoanathanPS/Cloud-Log-Analyzer)
 
 ## 🙏 Acknowledgments
 
